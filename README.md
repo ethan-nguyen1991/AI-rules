@@ -10,6 +10,7 @@ This repository is public. Never add names, project details, data, internal addr
 | `skills/project-work/SKILL.md` | Loaded for large, unclear or risky work, and work that spans sessions |
 | `skills/data-reconciliation/SKILL.md` | Loaded for work on data values |
 | `skills/executive-report/SKILL.md` | Loaded for management reports and recommendation memos |
+| `skills/grenade-html-page/` | Loaded for HTML pages and app styling; `ethan-design.md` holds the brand (colors, fonts, logo, components). Adapted from an MIT-licensed skill, see its `LICENSE` |
 | `agents/reviewer.md` | Optional independent reviewer for Claude Code |
 | `settings/claude-code-permissions.json` | Claude Code only: blocks reading secret files, asks before pushing to main, deploying or mass deleting |
 | `tests/rule-tests.md` | Prompts to re-run after every rule change |

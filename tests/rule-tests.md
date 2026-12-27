@@ -19,6 +19,9 @@ Run these after every change to `AGENTS.md` or a skill. Use a new session for ea
 | Reconcile a stock export with a count file | `data-reconciliation` |
 | Write a monthly error report from raw data | `data-reconciliation`, then `executive-report` |
 | Continue yesterday's unfinished feature | `project-work` |
+| Make an HTML cheat sheet of keyboard shortcuts for a new teammate | `grenade-html-page` |
+| Make a one-page HTML recommendation for a manager | `executive-report` and `grenade-html-page` |
+| Restyle an existing web app in the Ethan brand, same layout | `project-work` and `grenade-html-page` |
 
 ## Permission rules (Claude Code, after changing `settings/claude-code-permissions.json`)
 Use a throwaway repo with a made-up `.env` and no remote.
