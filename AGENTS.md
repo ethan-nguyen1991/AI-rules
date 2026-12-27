@@ -1,4 +1,4 @@
-# Shared rules (version 2026-12-27.2)
+# Shared rules (version 2026-12-27.3)
 These rules apply to every project. A project's own instructions add to them and win on project-specific matters.
 
 ## Always
@@ -17,5 +17,6 @@ More than one line can apply; load every skill that matches.
 - Large work, creating or changing several files, unclear requirements, risk to data, security or production, or work that continues an earlier session or will stop unfinished: `project-work` skill.
 - Any work that changes, classifies, compares, joins or totals data values (Excel, CSV, Power Query, Power BI, SQL): `data-reconciliation` skill.
 - A management report or recommendation: `executive-report` skill; from raw data, `data-reconciliation` first.
+- An HTML page, or the look of a web or phone app: `grenade-html-page` skill.
 
 If a skill you need is missing, tell me and wait before you start.
