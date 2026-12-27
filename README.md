@@ -11,8 +11,10 @@ This repository is public. Never add names, project details, data, internal addr
 | `skills/data-reconciliation/SKILL.md` | Loaded for work on data values |
 | `skills/executive-report/SKILL.md` | Loaded for management reports and recommendation memos |
 | `agents/reviewer.md` | Optional independent reviewer for Claude Code |
+| `settings/claude-code-permissions.json` | Claude Code only: blocks reading secret files, asks before pushing to main, deploying or mass deleting |
 | `tests/rule-tests.md` | Prompts to re-run after every rule change |
 
 When you change `AGENTS.md`, change the version in its first line. Keep the words "Shared rules (version" there: the setup script checks for them.
 A new skill must also be added to the cloud setup script and to the install commands for each machine.
+The permission file is merged into each machine's own `~/.claude/settings.json`. It catches the usual form of a command, not every form, so the written rules still apply.
 Cloud sessions can take about two days to pick up a change.
