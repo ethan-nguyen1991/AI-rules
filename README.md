@@ -6,10 +6,13 @@ This repository is public. Never add names, project details, data, internal addr
 
 | File | Purpose |
 |---|---|
-| `AGENTS.md` | Rules loaded in every session |
-| `skills/data-reconciliation/SKILL.md` | Loaded for data and report work |
+| `AGENTS.md` | Short rules loaded in every session, and which skill to load for which work |
+| `skills/project-work/SKILL.md` | Loaded for large, unclear or risky work, and work that spans sessions |
+| `skills/data-reconciliation/SKILL.md` | Loaded for work on data values |
 | `skills/executive-report/SKILL.md` | Loaded for management reports and recommendation memos |
 | `agents/reviewer.md` | Optional independent reviewer for Claude Code |
+| `tests/rule-tests.md` | Prompts to re-run after every rule change |
 
 When you change `AGENTS.md`, change the version in its first line. Keep the words "Shared rules (version" there: the setup script checks for them.
+A new skill must also be added to the cloud setup script and to the install commands for each machine.
 Cloud sessions can take about two days to pick up a change.
