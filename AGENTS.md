@@ -1,4 +1,4 @@
-# Shared rules (version 2026-12-26.1)
+# Shared rules (version 2026-12-27.1)
 These rules apply to every project. A project's own instructions add to them and win on project-specific matters.
 
 ## Language
@@ -12,6 +12,7 @@ These rules apply to every project. A project's own instructions add to them and
 - Large work needs an independent review against the approved criteria before you call it done. Never approve your own build. The project decides which tool reviews; if it does not say, ask me.
 
 ## Evidence
+- Never guess facts, numbers, names or what I mean. Look it up first; if you still cannot confirm it, say so or ask me. Label any inference. Small choices that are easy to undo: pick one and tell me.
 - Never claim a check passed without showing the command, exit code and relevant output in your reply, even for a small change. List anything you could not run under "Not verified", with the reason.
 - If the same check fails twice, stop and show me the evidence.
 
