@@ -7,8 +7,8 @@ This repository is public. Never add names, project details, data, internal addr
 | File | Purpose |
 |---|---|
 | `AGENTS.md` | Short rules loaded in every session, and which skill to load for which work |
-| `skills/project-work/SKILL.md` | Loaded for large, unclear or risky work |
-| `skills/data-reconciliation/SKILL.md` | Loaded for data and report work |
+| `skills/project-work/SKILL.md` | Loaded for large, unclear or risky work, and work that spans sessions |
+| `skills/data-reconciliation/SKILL.md` | Loaded for work on data values |
 | `skills/executive-report/SKILL.md` | Loaded for management reports and recommendation memos |
 | `agents/reviewer.md` | Optional independent reviewer for Claude Code |
 | `tests/rule-tests.md` | Prompts to re-run after every rule change |
