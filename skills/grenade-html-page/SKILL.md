@@ -7,13 +7,13 @@ description: Make a plain HTML page on a topic for a named reader (brief, report
 
 Two jobs:
 - **A page on a topic for a reader** (brief, report, guide, dashboard, tool, slides): follow every section below. Build ONE self-contained HTML file, never a plain document or a long chat reply.
-- **Styling an app that already exists**: read `ethan-design.md` next to this file and use only that. Keep the app's layout, text, behaviour, file structure and framework unless I ask to change them. Skip sections 1 to 7.
+- **Styling an app that already exists**: read `ethan-design.md` next to this file and use only that. Keep the app's layout, text, language, navigation, header and footer, behaviour, files and framework unless I ask to change them. This beats section 0. From section 0, use only the choice of brand. Skip sections 1 to 7.
 
 Adapted from rubenhassid1/grenade (MIT, see `LICENSE`). Everything needed is in this folder: do not fetch that repo. These rules beat your design defaults. If `executive-report` also applies, its content, evidence and status-color rules win; this skill decides only the layout and look.
 
 ## 0. Brand (mandatory)
 
-- Default: the Ethan brand, for my own products. Read `ethan-design.md` before building and use its logo, colors, fonts, header and footer.
+- Default: the Ethan brand, for my own products. Read `ethan-design.md` before building. New pages use its logo, colors, fonts, header and footer; restyling an existing app follows its restyling rule instead.
 - Exception: work for my employer or a client uses their style. If you have no style file for them, ask once which references to use. Never invent their colors or logo.
 - The layout rules below apply under any brand. The brand changes only the logo, colors, fonts, header and footer.
 
@@ -71,7 +71,7 @@ When a job mixes two, lead with the main one. Never give every page the same ske
 
 ## 5. Style kit
 
-Start from the Tokens block in `ethan-design.md`, then add this CSS, then only what the page needs. For another brand, keep the token names and change their values.
+Start from the Tokens block in `ethan-design.md`, then add this CSS, then only what the page needs. Wrap the header, content and footer in one `<div class="page">`, except for slides. For another brand, keep the token names and change their values.
 
 - Fonts: serif (Fraunces, fallback Georgia) for title and section headings; sans (Inter, fallback system-ui) for everything else. Load them with one Google Fonts link (`https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500&family=Inter:wght@400;500;600&display=swap`); the page must still read with fallbacks.
 - Sizes (Ethan type scale): only 44px (title and big numbers), 28px (section headings), 18px (card titles, Inter 600), 16px (text), 14px (small text, meta line), 12px (labels, uppercase, 0.12em tracking).
@@ -84,6 +84,7 @@ Start from the Tokens block in `ethan-design.md`, then add this CSS, then only w
 
 ```css
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 var(--font-sans); }
+.page { max-width: 1120px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 24px); }
 h1, h2 { font-family: var(--font-serif); font-weight: 500; margin: 0; text-wrap: balance; }
 h1 { font-size: 44px; line-height: 1.1; letter-spacing: -0.02em; } h2 { font-size: 28px; line-height: 1.2; letter-spacing: -0.01em; }
 h3 { font: 600 18px/1.4 var(--font-sans); margin: 0; }

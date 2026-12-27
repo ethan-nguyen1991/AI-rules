@@ -89,7 +89,7 @@ Define these once. If the app follows the system theme, set the dark values on `
 The mark is three rounded bars, left-aligned, growing longer downward. ViewBox `0 0 64 64`:
 
 ```html
-<svg viewBox="0 0 64 64" role="img" aria-label="Ethan"><rect x="6" y="10" width="26" height="10" rx="5" fill="var(--amber)"/><rect x="6" y="27" width="40" height="10" rx="5" fill="var(--ink)"/><rect x="6" y="44" width="54" height="10" rx="5" fill="var(--ink)"/></svg>
+<svg width="32" height="32" viewBox="0 0 64 64" role="img" aria-label="Ethan"><rect x="6" y="10" width="26" height="10" rx="5" fill="var(--amber)"/><rect x="6" y="27" width="40" height="10" rx="5" fill="var(--ink)"/><rect x="6" y="44" width="54" height="10" rx="5" fill="var(--ink)"/></svg>
 ```
 
 - Wordmark: "Ethan" in Fraunces 500, letter-spacing -0.03em, beside or below the mark. On a dark ground the lower bars are `paper` #F7F4EE.
