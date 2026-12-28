@@ -6,7 +6,7 @@ description: Make a plain HTML page on a topic for a named reader (brief, report
 
 - **A page for a reader:** follow this file. Build one self-contained HTML file.
 - **A Claude Doc, Word, PDF or slides file, when I ask for one:** make that format, and use only sections 1 and 3 and the brand's logo, colors and fonts.
-- **Styling an app that already exists:** for an Ethan app, read `ethan-design.md` next to this file and use only that; for my employer's or a client's app, use only their style (see Brand). Keep the app's layout, text, language, navigation, header, footer and behaviour unless I ask to change them.
+- **Styling an app that already exists:** for an Ethan app, read `ethan-design.md` next to this file and use only that; for my employer's or a client's app, use only their style (see Brand). Keep the app's layout, text, language, navigation, header, footer, behaviour, files and framework unless I ask to change them.
 
 If `executive-report` also applies, its sections, evidence and status-color rules win; this skill decides only the layout and look. Adapted from rubenhassid1/grenade (MIT, see `LICENSE`).
 
