@@ -6,7 +6,7 @@ description: Make a plain HTML page on a topic for a named reader (brief, report
 
 - **A page for a reader:** follow this file. Build one self-contained HTML file.
 - **A Claude Doc, Word, PDF or slides file, when I ask for one:** make that format, and use only sections 1 and 3 and the brand's logo, colors and fonts.
-- **Styling an app that already exists:** read `ethan-design.md` next to this file and use only that. Keep the app's layout, text, language, navigation, header, footer and behaviour unless I ask to change them.
+- **Styling an app that already exists:** for an Ethan app, read `ethan-design.md` next to this file and use only that; for my employer's or a client's app, use only their style (see Brand). Keep the app's layout, text, language, navigation, header, footer and behaviour unless I ask to change them.
 
 If `executive-report` also applies, its sections, evidence and status-color rules win; this skill decides only the layout and look. Adapted from rubenhassid1/grenade (MIT, see `LICENSE`).
 
@@ -46,7 +46,7 @@ Start from the Tokens block in `ethan-design.md`, then this CSS, then only what 
 
 - Every Ethan page opens with the header and ends with the footer in `ethan-design.md`, copied whole, with their CSS last.
 - Text sizes: 44, 28, 18, 16, 14 and 12px only.
-- Charts: inline SVG, or Chart.js from cdn.jsdelivr.net. Main series in `amber`, the rest in `muted`.
+- Charts: inline SVG, or Chart.js from cdn.jsdelivr.net. Main series in `amber`, the rest in `muted`. When several series matter equally, use the series colors in `ethan-design.md`.
 - Boxes grow with their content; at most 6 columns; no `white-space: nowrap` in a box under 200px.
 
 ```css
@@ -70,4 +70,5 @@ button.main { background: var(--ink); color: var(--paper); border-color: var(--i
 ## 5. Check and deliver
 - Open it at 1440px and 400px wide, and in dark if the page has a dark theme: nothing overflows, overlaps or breaks inside a number.
 - Read only the first screen: the point, the reason and the ask are clear.
-- Deliver a file or a private page. Making it public needs my yes. In the reply, say in one or two sentences what was built and for whom, and what you could not check.
+- Deliver a file. Publish it to a link, even a private one, only if I ask. Making it public needs my yes.
+- In the reply, say in one or two sentences what was built and for whom, then give the check evidence and the "Not verified" list that `AGENTS.md` requires.
