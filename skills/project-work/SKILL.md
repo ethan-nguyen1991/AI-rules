@@ -19,6 +19,6 @@ description: "Rules for large, unclear or risky work and for work that spans ses
 ## Finish
 - Check every acceptance criterion and show the evidence. List what you could not run under "Not verified", with the reason.
 - Large work needs an independent review against the approved criteria before you call it done. Never approve your own build. The project decides which tool reviews; if it does not say, ask me.
-- For such a product, add one line to `CHANGELOG.md` for each change you propose to merge into main: date, what users get, how it was checked. Passing tests is not proof of success: when a success measure has real data, record the result and date beside it in `docs/PRODUCT.md`; until then write "not measured".
+- For such a product, each `CHANGELOG.md` line gives the date, what users get and how it was checked. When a success measure has real data, record the result and date beside it in `docs/PRODUCT.md`.
 - Deliver code and docs through a working Git branch, not a zip file.
 - If work is unfinished, update the handoff file before you stop: current state only, about 30 lines.

@@ -5,7 +5,7 @@ Newest first. For each version: what changed, why, and how it was checked. "Not 
 - **Cost rule:** use only paid-for allowances; stop when one runs out. Why: a written limit on surprise charges.
 - **Product page and changelog in `project-work`:** for products with users only. Why: most projects did not say who the product is for or how success is measured.
 - **This changelog and `SCORECARD.md`.** Why: there was no record of changes and no evidence that the rules help.
-- Checked: not checked yet; needs rule tests 3, 6 and 7 in new sessions.
+- Checked: not checked yet; needs the behaviour and routing tests in new sessions.
 
 ## 2026-12-28.1
 - One different fix is allowed after two failed checks; `project-work` tidied; `grenade-html-page` shortened and its conflicts fixed. Why: rules audit for Claude Opus 5.6.

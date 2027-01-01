@@ -17,7 +17,7 @@ This repository is public. Never add names, project details, data, internal addr
 | `SCORECARD.md` | Weekly numbers that show whether the rules help |
 | `tests/rule-tests.md` | Prompts to re-run after every rule change |
 
-When you change `AGENTS.md`, change the version in its first line and add an entry to `CHANGELOG.md`. Keep the words "Shared rules (version" there: the setup script checks for them.
+When you change `AGENTS.md` or a skill, change the version in the first line of `AGENTS.md` and add an entry to `CHANGELOG.md`. Keep the words "Shared rules (version" there: the setup script checks for them.
 A new skill must also be added to the cloud setup script and to the install commands for each machine.
 The permission file is merged into each machine's own `~/.claude/settings.json`. It catches the usual form of a command, not every form, so the written rules still apply.
 Cloud sessions can take about two days to pick up a change.
