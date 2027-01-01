@@ -35,6 +35,8 @@ The relay is a script installed on the owner's Mac at `~/.a2p-relay/tool/relay` 
 
 Set `checks` and `setup` to the project's real commands, and add its deploy scripts to `protected`.
 
+- Declare the test environment in the same file when checks need a venv, browsers or other large tools: `testEnv`, a list of `{cmd, minutes}` steps with pinned versions that install into `$RELAY_ENV`; checks use them from `$RELAY_ENV`. The relay builds it once per project and reuses it. Never copy such tools into a run folder by hand. Show the steps to the owner: they run with network access, outside the sandbox.
+
 ## Write a task
 File name: lowercase letters, digits and hyphens (3 to 61 characters); it becomes the branch `relay/<name>`. Only these three sections are allowed, and criteria are numbered in order.
 
