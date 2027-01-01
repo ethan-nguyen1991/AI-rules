@@ -3,7 +3,7 @@ Newest first. For each version: what changed, why, and how it was checked. "Not 
 
 ## 2027-01-01.1
 - **Cost rule:** use only paid-for allowances; stop when one runs out. Why: a written limit on surprise charges.
-- **Product page and changelog in `project-work`:** for products with users only. Why: most projects did not say who the product is for or how success is measured.
+- **Product page and changelog in `AGENTS.md` and `project-work`:** for products with users only. Why: most projects did not say who the product is for or how success is measured.
 - **This changelog and `SCORECARD.md`.** Why: there was no record of changes and no evidence that the rules help.
 - Checked: not checked yet; needs the behaviour and routing tests in new sessions.
 
