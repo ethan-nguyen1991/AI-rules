@@ -1,6 +1,10 @@
 # Changelog
 Newest first. For each version: what changed, why, and how it was checked. "Not checked" is a valid answer. Entries before 2027-01-01.1 were rebuilt from the Git history.
 
+## 2027-01-01.3
+- **Clearer wording:** the cost rule bans paid API keys, not every key; after "make it happen", unknown facts in `docs/PRODUCT.md` are written as "TBD". Why: both lines could be read two ways.
+- Checked: not checked yet; needs the behaviour and routing tests in new sessions.
+
 ## 2027-01-01.2
 - **Lighter routing:** touching several files no longer loads `project-work` by itself; a small, clear, low-risk change stays small. Why: plan and approval were too heavy for small work.
 - Checked: not checked yet; needs the behaviour and routing tests in new sessions.
