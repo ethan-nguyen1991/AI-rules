@@ -1,4 +1,4 @@
-# Shared rules (version 2027-01-01.3)
+# Shared rules (version 2027-01-01.4)
 These rules apply to every project. A project's own instructions add to them and win on project-specific matters.
 
 ## Always
