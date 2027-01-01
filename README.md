@@ -11,6 +11,7 @@ This repository is public. Never add names, project details, data, internal addr
 | `skills/data-reconciliation/SKILL.md` | Loaded for work on data values |
 | `skills/executive-report/SKILL.md` | Loaded for management reports and recommendation memos |
 | `skills/grenade-html-page/` | Loaded for HTML pages and app styling; `ethan-design.md` holds the brand (colors, fonts, logo, components). Adapted from an MIT-licensed skill, see its `LICENSE` |
+| `skills/relay/` | Loaded to run coding tasks through the local relay; `run.mjs` is the launcher for any project. macOS only. Test: `node --test tests/relay-run.test.mjs` |
 | `agents/reviewer.md` | Optional independent reviewer for Claude Code |
 | `settings/claude-code-permissions.json` | Claude Code only: blocks reading secret files, asks before pushing to main, deploying or mass deleting |
 | `CHANGELOG.md` | What changed in each version, why, and how it was checked |

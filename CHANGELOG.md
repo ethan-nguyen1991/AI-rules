@@ -1,6 +1,10 @@
 # Changelog
 Newest first. For each version: what changed, why, and how it was checked. "Not checked" is a valid answer. Entries before 2027-01-01.1 were rebuilt from the Git history.
 
+## 2027-01-01.3
+- **New `relay` skill** with one launcher for any project, macOS only. Why: each project had its own copy, and those copies sent no Telegram notice.
+- Checked: `node --test tests/relay-run.test.mjs` with a fake relay. Not checked: a real run through the launcher.
+
 ## 2027-01-01.2
 - **Lighter routing:** touching several files no longer loads `project-work` by itself; a small, clear, low-risk change stays small. Why: plan and approval were too heavy for small work.
 - Checked: not checked yet; needs the behaviour and routing tests in new sessions.
