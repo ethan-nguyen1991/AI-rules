@@ -25,7 +25,7 @@ const configFile = join(home, project, 'config.json')
 if (!existsSync(configFile)) fail(`missing config: ${configFile}`)
 
 // The relay files its records under the repository folder name, so both names must match.
-const repo = resolve(process.env.RELAY_REPO || join(homedir(), 'Github', project))
+const repo = resolve(process.env.RELAY_REPO || join(process.env.RELAY_REPOS_DIR || join(homedir(), 'Github'), project))
 if (basename(repo) !== project) fail(`repository folder ${repo} is not named ${project}`)
 if (!existsSync(join(repo, '.git'))) fail(`not a Git repository: ${repo}`)
 

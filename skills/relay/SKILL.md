@@ -67,7 +67,7 @@ node <this skill folder>/run.mjs <project> <task.md> [more-tasks.md]
 
 ## Telegram
 - On: `touch ~/.a2p-relay/telegram-on`. Off: `rm ~/.a2p-relay/telegram-on`. One switch for all projects.
-- The switch alone is not enough: the relay also needs `~/.a2p-relay/notify-secrets-path`, a file naming the secrets file that holds `HERMES_NOTIFY_SECRET`, and the local Hermes service on `127.0.0.1:8644` (see the tool's README). If either is missing it only prints one line on stderr.
+- The switch alone is not enough: the relay also needs `~/.a2p-relay/notify-secrets-path`, a file naming the secrets file that holds `HERMES_NOTIFY_SECRET`, and the local notification service (see the tool's README). If either is missing it only prints one line on stderr.
 - A command refused before any task starts (unapproved or invalid task, duplicate name, bad config, a `run.mjs` error) sends nothing; read the terminal.
 - One message when a run command ends, with the project, the time and each task's outcome. An interrupted run sends nothing, and neither does work done outside the relay.
 - The Telegram commands `/trangthai`, `/viec`, `/chay`, `/dung`, where installed, cover every project. `/chay` runs only queued tasks, shown first. There is no merge or deploy command.
