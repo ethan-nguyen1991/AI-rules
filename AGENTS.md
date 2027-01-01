@@ -1,4 +1,4 @@
-# Shared rules (version 2027-01-01.1)
+# Shared rules (version 2027-01-01.2)
 These rules apply to every project. A project's own instructions add to them and win on project-specific matters.
 
 ## Always
@@ -15,8 +15,8 @@ These rules apply to every project. A project's own instructions add to them and
 
 ## Then load only what the work needs
 More than one line can apply; load every skill that matches.
-- A question, or a small, clear, low-risk change: do it and check it. No plan, no skill. Renaming or formatting a column counts as small if no values change and it is not in a production system.
-- Large work, creating or changing several files, unclear requirements, risk to data, security or production, or work that continues an earlier session or will stop unfinished: `project-work` skill.
+- A question, or a small, clear, low-risk change, even if it touches a few files: do it and check it. No plan, no skill. Renaming or formatting a column counts as small if no values change and it is not in a production system.
+- Large work (including changes spread across many files), unclear requirements, risk to data, security or production, or work that continues an earlier session or will stop unfinished: `project-work` skill.
 - Any work that changes, classifies, compares, joins or totals data values (Excel, CSV, Power Query, Power BI, SQL): `data-reconciliation` skill.
 - A management report or recommendation: `executive-report` skill; from raw data, `data-reconciliation` first.
 - An HTML page, or the look of a web or phone app: `grenade-html-page` skill.

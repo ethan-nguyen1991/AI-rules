@@ -1,6 +1,10 @@
 # Changelog
 Newest first. For each version: what changed, why, and how it was checked. "Not checked" is a valid answer. Entries before 2027-01-01.1 were rebuilt from the Git history.
 
+## 2027-01-01.2
+- **Lighter routing:** touching several files no longer loads `project-work` by itself; a small, clear, low-risk change stays small. Why: plan and approval were too heavy for small work.
+- Checked: not checked yet; needs the behaviour and routing tests in new sessions.
+
 ## 2027-01-01.1
 - **Cost rule:** use only paid-for allowances; stop when one runs out. Why: a written limit on surprise charges.
 - **Product page and changelog in `AGENTS.md` and `project-work`:** for products with users only. Why: most projects did not say who the product is for or how success is measured.
