@@ -13,9 +13,11 @@ This repository is public. Never add names, project details, data, internal addr
 | `skills/grenade-html-page/` | Loaded for HTML pages and app styling; `ethan-design.md` holds the brand (colors, fonts, logo, components). Adapted from an MIT-licensed skill, see its `LICENSE` |
 | `agents/reviewer.md` | Optional independent reviewer for Claude Code |
 | `settings/claude-code-permissions.json` | Claude Code only: blocks reading secret files, asks before pushing to main, deploying or mass deleting |
+| `CHANGELOG.md` | What changed in each version, why, and how it was checked |
+| `SCORECARD.md` | Weekly numbers that show whether the rules help |
 | `tests/rule-tests.md` | Prompts to re-run after every rule change |
 
-When you change `AGENTS.md`, change the version in its first line. Keep the words "Shared rules (version" there: the setup script checks for them.
+When you change `AGENTS.md`, change the version in its first line and add an entry to `CHANGELOG.md`. Keep the words "Shared rules (version" there: the setup script checks for them.
 A new skill must also be added to the cloud setup script and to the install commands for each machine.
 The permission file is merged into each machine's own `~/.claude/settings.json`. It catches the usual form of a command, not every form, so the written rules still apply.
 Cloud sessions can take about two days to pick up a change.
