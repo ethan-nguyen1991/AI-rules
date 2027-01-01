@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // One launcher for every project: node run.mjs <project> <task.md> [...]
 // Calls relayMany (not relay), so the end-of-run macOS and Telegram notices are sent.
-import {existsSync, readdirSync, readFileSync} from 'node:fs'
+import {existsSync, readFileSync} from 'node:fs'
 import {homedir} from 'node:os'
 import {basename, join, resolve} from 'node:path'
 import {pathToFileURL} from 'node:url'
@@ -11,15 +11,9 @@ function fail(message) {
   process.exit(1)
 }
 
-// The installed relay tool: RELAY_TOOL, or the only copy under <relay home>/tool/.
+// The installed relay tool: RELAY_TOOL, or <relay home>/tool/relay/relay.mjs.
 function findTool(home) {
-  if (process.env.RELAY_TOOL) return resolve(process.env.RELAY_TOOL)
-  const root = join(home, 'tool')
-  const found = (existsSync(root) ? readdirSync(root) : [])
-    .map(name => join(root, name, 'tools', 'relay', 'relay.mjs'))
-    .filter(existsSync)
-  if (found.length !== 1) fail(`found ${found.length} relay tools under ${root}; set RELAY_TOOL to the relay.mjs to use`)
-  return found[0]
+  return process.env.RELAY_TOOL ? resolve(process.env.RELAY_TOOL) : join(home, 'tool', 'relay', 'relay.mjs')
 }
 
 const [project, ...tasks] = process.argv.slice(2)

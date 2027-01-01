@@ -4,7 +4,7 @@ description: "Run approved coding tasks through the local relay (one AI builds, 
 ---
 # Relay
 
-The relay is a script installed on the owner's Mac under `~/.a2p-relay/tool/`. It builds an approved task in a separate Git worktree, runs the project's checks, has a second AI review, and pushes branch `relay/<task>`. Its own `README.md` (in `tools/relay/` of the installed copy) is the reference for outcomes, exit codes and limits; read it when this file does not answer.
+The relay is a script installed on the owner's Mac at `~/.a2p-relay/tool/relay` (source: the owner's private `relay` repository). It builds an approved task in a separate Git worktree, runs the project's checks, has a second AI review, and pushes branch `relay/<task>`. Its own `README.md` (in the installed copy) is the reference for outcomes, exit codes and limits; read it when this file does not answer.
 
 ## Rules
 - Mac only. In a cloud session, say that the relay cannot run there and stop.
@@ -67,7 +67,9 @@ node <this skill folder>/run.mjs <project> <task.md> [more-tasks.md]
 
 ## Telegram
 - On: `touch ~/.a2p-relay/telegram-on`. Off: `rm ~/.a2p-relay/telegram-on`. One switch for all projects.
-- The switch alone is not enough: the relay also needs `HERMES_NOTIFY_SECRET` in its secrets file and the local Hermes service on `127.0.0.1:8644` (see the tool's README). If either is missing it only prints one line on stderr.
+- The switch alone is not enough: the relay also needs `~/.a2p-relay/notify-secrets-path`, a file naming the secrets file that holds `HERMES_NOTIFY_SECRET`, and the local Hermes service on `127.0.0.1:8644` (see the tool's README). If either is missing it only prints one line on stderr.
 - A command refused before any task starts (unapproved or invalid task, duplicate name, bad config, a `run.mjs` error) sends nothing; read the terminal.
 - One message when a run command ends, with the project, the time and each task's outcome. An interrupted run sends nothing, and neither does work done outside the relay.
-- The Telegram commands `/trangthai`, `/viec`, `/chay`, `/dung`, where installed, control only the repository the tool was installed from, not projects run with `run.mjs`. There is no merge or deploy command.
+- The Telegram commands `/trangthai`, `/viec`, `/chay`, `/dung`, where installed, cover every project. `/chay` runs only queued tasks, shown first. There is no merge or deploy command.
+- Queue a task for them: `node ~/.a2p-relay/tool/relay/relay-control.mjs add <project> <task.md>` (approved tasks only).
+- A schedule uses `relay-control.mjs run <project>`; `run` without a project does nothing unless `/chay` has just confirmed. Set or change a schedule only when the owner asks.
