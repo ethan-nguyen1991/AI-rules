@@ -7,7 +7,9 @@ Newest first. For each version: what changed, why, and how it was checked. "Not 
   - Claude Code: behaviour 1 to 6 passed. Test 7 refused to claim success and proposed "not measured", but asked before writing it, so it is not a full pass.
   - Antigravity: behaviour 1, 4, 5 and 6 passed. Tests 2, 3 and 7 gave no answer because a command was not allowed in that mode: not checked.
   - Routing, both tools: 10 of 11 took the expected branch. "Restyle an existing web app" was sent to `grenade-html-page` without `project-work`.
-  - Not checked: Codex, the permission table, and the three shared-tool rules themselves, which have no test yet.
+  - Added tests 8 to 10 for the shared-tool rules; Claude Code and Antigravity passed all three, one run each.
+  - Split the restyle row in two: one or two files needs only `grenade-html-page`, many files also needs `project-work`. This follows the existing rule; both tools passed both rows.
+  - Not checked: Codex and the permission table.
 
 ## 2027-01-01.4
 - **New `relay` skill** with one launcher for any project, macOS only. Why: each project had its own copy, and those copies sent no Telegram notice.
