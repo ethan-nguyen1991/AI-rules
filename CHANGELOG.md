@@ -1,6 +1,10 @@
 # Changelog
 Newest first. For each version: what changed, why, and how it was checked. "Not checked" is a valid answer. Entries before 2027-01-01.1 were rebuilt from the Git history.
 
+## 2027-01-02.3
+- **Merge command renamed:** the line in `AGENTS.md` now names `/merge <n>` instead of `/gop <n>`. Why: the owner asked for the English name.
+- Not checked: `tests/rule-tests.md` was not run.
+
 ## 2027-01-02.2
 - **Merge from Telegram:** one line in `AGENTS.md`: a `/gop <n>` that the owner types in Telegram is the yes to merge that one listed relay branch. Why: the relay now has that command, and merging into main still needs the owner's yes.
 - Not checked: `tests/rule-tests.md` was not run.
