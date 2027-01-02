@@ -1,6 +1,10 @@
 # Changelog
 Newest first. For each version: what changed, why, and how it was checked. "Not checked" is a valid answer. Entries before 2027-01-01.1 were rebuilt from the Git history.
 
+## 2027-01-02.4
+- **Relay Telegram commands are all `/relay_*`:** `AGENTS.md` names `/relay_merge <n>` as the typed yes to merge; the relay skill lists the new names and no longer says there is no merge command. Why: the owner asked for English names that do not clash with Hermes commands.
+- Checked: relay skill tests. Not checked: `tests/rule-tests.md` was not run.
+
 ## 2027-01-02.3
 - **Merge command renamed:** the line in `AGENTS.md` now names `/merge <n>` instead of `/gop <n>`. Why: the owner asked for the English name.
 - Not checked: `tests/rule-tests.md` was not run.
