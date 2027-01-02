@@ -1,6 +1,10 @@
 # Changelog
 Newest first. For each version: what changed, why, and how it was checked. "Not checked" is a valid answer. Entries before 2027-01-01.1 were rebuilt from the Git history.
 
+## 2027-01-02.2
+- **Merge from Telegram:** one line in `AGENTS.md`: a `/gop <n>` that the owner types in Telegram is the yes to merge that one listed relay branch. Why: the relay now has that command, and merging into main still needs the owner's yes.
+- Not checked: `tests/rule-tests.md` was not run.
+
 ## 2027-01-02.1
 - **Shared tools:** three rules in `AGENTS.md`: reuse heavy tools, keep project libraries separate, and list the users of a shared tool before removing it. Why: tools were downloaded again for each project, and removing one Python version broke six environments.
 - Checked 2027-01-02 with `tests/rule-tests.md`, one run each in new non-interactive sessions; the routing table was asked as one prompt.
