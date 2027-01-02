@@ -72,6 +72,6 @@ node <this skill folder>/run.mjs <project> <task.md> [more-tasks.md]
 - The switch alone is not enough: the relay also needs `~/.a2p-relay/notify-secrets-path`, a file naming the secrets file that holds `HERMES_NOTIFY_SECRET`, and the local notification service (see the tool's README). If either is missing it only prints one line on stderr.
 - A command refused before any task starts (unapproved or invalid task, duplicate name, bad config, a `run.mjs` error) sends nothing; read the terminal.
 - One message when a run command ends, with the project, the time and each task's outcome. An interrupted run sends nothing, and neither does work done outside the relay.
-- The Telegram commands `/trangthai`, `/viec`, `/chay`, `/dung`, where installed, cover every project. `/chay` runs only queued tasks, shown first. There is no merge or deploy command.
+- The Telegram commands `/relay_status`, `/relay_waiting`, `/relay_start`, `/relay_stop`, where installed, cover every project. `/relay_start` runs only queued tasks, shown first. `/relay_merge` merges one accepted branch and `/relay_staging` puts one item on staging, each by the number the owner types. There is no production command.
 - Queue a task for them: `node ~/.a2p-relay/tool/relay/relay-control.mjs add <project> <task.md>` (approved tasks only).
-- A schedule uses `relay-control.mjs run <project>`; `run` without a project does nothing unless `/chay` has just confirmed. Set or change a schedule only when the owner asks.
+- A schedule uses `relay-control.mjs run <project>`; `run` without a project does nothing unless `/relay_start` has just confirmed. Set or change a schedule only when the owner asks.
