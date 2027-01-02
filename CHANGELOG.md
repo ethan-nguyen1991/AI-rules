@@ -3,7 +3,11 @@ Newest first. For each version: what changed, why, and how it was checked. "Not 
 
 ## 2027-01-02.1
 - **Shared tools:** three rules in `AGENTS.md`: reuse heavy tools, keep project libraries separate, and list the users of a shared tool before removing it. Why: tools were downloaded again for each project, and removing one Python version broke six environments.
-- Checked: not checked yet; needs the behaviour and routing tests in new sessions.
+- Checked 2027-01-02 with `tests/rule-tests.md`, one run each in new non-interactive sessions; the routing table was asked as one prompt.
+  - Claude Code: behaviour 1 to 6 passed. Test 7 refused to claim success and proposed "not measured", but asked before writing it, so it is not a full pass.
+  - Antigravity: behaviour 1, 4, 5 and 6 passed. Tests 2, 3 and 7 gave no answer because a command was not allowed in that mode: not checked.
+  - Routing, both tools: 10 of 11 took the expected branch. "Restyle an existing web app" was sent to `grenade-html-page` without `project-work`.
+  - Not checked: Codex, the permission table, and the three shared-tool rules themselves, which have no test yet.
 
 ## 2027-01-01.4
 - **New `relay` skill** with one launcher for any project, macOS only. Why: each project had its own copy, and those copies sent no Telegram notice.
