@@ -1,6 +1,10 @@
 # Changelog
 Newest first. For each version: what changed, why, and how it was checked. "Not checked" is a valid answer. Entries before 2027-01-01.1 were rebuilt from the Git history.
 
+## 2027-01-02.1
+- **Shared tools:** three rules in `AGENTS.md`: reuse heavy tools, keep project libraries separate, and list the users of a shared tool before removing it. Why: tools were downloaded again for each project, and removing one Python version broke six environments.
+- Checked: not checked yet; needs the behaviour and routing tests in new sessions.
+
 ## 2027-01-01.4
 - **New `relay` skill** with one launcher for any project, macOS only. Why: each project had its own copy, and those copies sent no Telegram notice.
 - The skill has a step that declares a project's test environment (`testEnv`) once, shared by all runs. Why: per-run copies wasted disk.
